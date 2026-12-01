@@ -85,7 +85,7 @@ export default function Rates() {
         <div className="mt-8 bg-white rounded-2xl border border-navy/5 p-6 text-sm text-navy-dark/75 leading-relaxed space-y-2">
           <p>* Si la mascota es recogida antes de las 12h se cobra una tarifa fija de 10€; después de esa hora se cobra el día completo.</p>
           <p>* El precio incluye la comida, el baño y la estancia. Se recomienda traer juguetes o cama para familiarizar el ambiente del animal.</p>
-          <p>* Ampliaciones de estancia sujetas a disponibilidad. Temporada alta con suplemento de 1€/animal (verano, 15 diciembre–7 enero, Semana Santa y temporada de comuniones).</p>
+          <p>* Ampliaciones de estancia sujetas a disponibilidad. Temporada alta con suplemento de 1.5€/animal (verano, 15 diciembre–7 enero, Semana Santa y temporada de comuniones).</p>
           <p>* Recogida a domicilio gratuita en un radio de 5 km. Ampliación hasta 20 km con suplemento: 10 km 12€ · 15 km 18€ · 20 km 23€.</p>
         </div>
       </div>
