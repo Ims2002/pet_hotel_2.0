@@ -13,7 +13,7 @@ const OTHER_RATES = {
   rows: [
     ['Paseo 15 minutos', '15€', '20€'],
     ['Cuidado a domicilio 1 gato', '15€ (1 visita) / 20€ (2 visitas)', '17€ (1 visita) / 22€ (2 visitas)'],
-    ['Cuidado a domicilio 2 gatos', '20€ (1 visita) / 25€ (2 visitas)', '22€ (1 visita) / 27€ (2 visitas)'],
+    ['Cuidado a domicilio 2 gatos', '20€ (1 visita) / 30€ (2 visitas)', '22€ (1 visita) / 37€ (2 visitas)'],
     ['Cuidado larga estancia (+30 días)*', '20€', '22€'],
     ['Cuidado a domicilio perro', 'Consultar', 'Consultar'],
   ],
