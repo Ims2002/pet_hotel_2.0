@@ -1,20 +1,20 @@
 const STAY_RATES = {
   headers: ['Estancia / Mascota', 'Día\nEntre semana', 'Día + Noche\nEntre semana', 'Día\nFin de semana', 'Día + Noche\nFin de semana', 'Servicio Tarde + Noche'],
   rows: [
-    ['1 Mascota', '20€', '25€', '25€', '30€', '20€'],
-    ['2 Mascotas', '35€', '45€', '40€', '50€', '35€'],
-    ['3 Mascotas', '45€', '55€', '50€', '60€', '45€'],
-    ['4 Mascotas', '55€', '65€', '60€', '70€', '55€'],
+    ['1 Mascota', '22€', '30€', '27€', '35€', '25€'],
+    ['2 Mascotas', '37€', '50€', '42€', '55€', '40€'],
+    ['3 Mascotas', '47€', '60€', '52€', '65€', '50€'],
+    ['4 Mascotas', '57€', '70€', '62€', '75€', '60€'],
   ],
 }
 
 const OTHER_RATES = {
   headers: ['Servicio', 'Entre semana', 'Fin de semana o festivo'],
   rows: [
-    ['Paseo 15 minutos', '15€', '20€'],
-    ['Cuidado a domicilio 1 gato', '15€ (1 visita) / 20€ (2 visitas)', '17€ (1 visita) / 22€ (2 visitas)'],
-    ['Cuidado a domicilio 2 gatos', '20€ (1 visita) / 30€ (2 visitas)', '22€ (1 visita) / 37€ (2 visitas)'],
-    ['Cuidado larga estancia (+30 días)*', '20€', '22€'],
+    ['Paseo 15 minutos', '12€', '15€'],
+    ['Cuidado a domicilio 1 gato', '20€ (1 visita) / 25€ (2 visitas)', '25€ (1 visita) / 30€ (2 visitas)'],
+    ['Cuidado a domicilio 2 gatos', '30€ (1 visita) / 40€ (2 visitas)', '35€ (1 visita) / 45€ (2 visitas)'],
+    ['Cuidado larga estancia (+30 días)*', '25€', '27€'],
     ['Cuidado a domicilio perro', 'Consultar', 'Consultar'],
   ],
 }
